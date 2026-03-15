@@ -1,0 +1,16 @@
+instance,category,method_A,method_B,p_value,significant,better,median_A,median_B
+ch130,Medium,2-opt,3-opt,0.0,True,2-opt,6549.0,7030.5
+ch130,Medium,2-opt,Or-opt,0.0,True,2-opt,6549.0,7672.0
+ch130,Medium,3-opt,Or-opt,0.0,True,3-opt,7030.5,7672.0
+d198,Large,2-opt,3-opt,0.0,True,2-opt,16535.5,20942.0
+d198,Large,2-opt,Or-opt,0.0,True,2-opt,16535.5,25722.0
+d198,Large,3-opt,Or-opt,0.0961,False,No difference,20942.0,25722.0
+eil51,Small,2-opt,3-opt,0.0,True,2-opt,439.5,454.5
+eil51,Small,2-opt,Or-opt,0.0,True,2-opt,439.5,453.5
+eil51,Small,3-opt,Or-opt,0.959,False,No difference,454.5,453.5
+kroA100,Medium,2-opt,3-opt,0.0,True,2-opt,22500.5,23426.0
+kroA100,Medium,2-opt,Or-opt,0.0,True,2-opt,22500.5,26027.0
+kroA100,Medium,3-opt,Or-opt,0.0,True,3-opt,23426.0,26027.0
+rat575,Large,2-opt,3-opt,0.0,True,2-opt,7740.5,22654.0
+rat575,Large,2-opt,Or-opt,0.0,True,2-opt,7740.5,28587.5
+rat575,Large,3-opt,Or-opt,0.0001,True,3-opt,22654.0,28587.5
